@@ -1,5 +1,5 @@
 **概要:**  
-WILL SDK for Document Android版で提供されているサンプルコード"BaXterSDKExample"のビルドと実行方法について解説する。
+WILL SDK for documents Android版で提供されているサンプルコード"BaXterSDKExample"のビルドと実行方法について解説する。
 
 **手順:**  
 - Windows上でAndroid Studioを使う。（Android Studio 2.3.3を使用）
@@ -8,7 +8,7 @@ WILL SDK for Document Android版で提供されているサンプルコード"Ba
 - [Build] - [Rebuild Project]でサンプルコードのビルドを実行
 - [Tool]-[Android]-[Android Device Monitor]でADMツールを実行し、[File Explorer]タブをクリックし、デバイス上の"SD Card"にテストで使用するXMPデータを含んだPDFファイルを転送する。
 - [Run] - [Run]（または- [Debug]）でサンプルアプリをEmulator上で実行する。
-- アプリUI上の[Open Document]をクリックし、転送したPDFファイルを指定する。 
+- アプリUI上の[Open Documents]をクリックし、転送したPDFファイルを指定する。 
 - PDFファイルから読み出されたXMPデータが表示される。
 
 **環境:**  
