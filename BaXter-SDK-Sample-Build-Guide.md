@@ -12,6 +12,6 @@ WILL SDK for Document Android版で提供されているサンプルコード"Ba
 - PDFファイルから読み出されたXMPデータが表示される。
 
 **環境:**  
-OS: Windows 10 version 1703
-IDE: Android Studio 2.3.3
-SDK: WILL-SDK-Documents-Android-1.1.1
+OS: Windows 10 version 1703  
+IDE: Android Studio 2.3.3  
+SDK: WILL-SDK-Documents-Android-1.1.1  
