@@ -11,7 +11,7 @@ WILL SDK for devices iOS版で提供されているサンプルコード "WillDe
 * [Product]-[Run]  
 * iOSデバイス上にアプリケーションのメイン画面が表示されるのを確認する。  
 * アプリ上の[Scan for Devices]をタップする。  
-* PHU-111デバイスの電源を入れて、スライドスイッチをBluetooth側に入れ、天面のボタンを6秒以上押す。  
+* PHU-111デバイスの電源を入れて、スライドスイッチをBluetooth側に入れ、天面のボタンを6秒以上押す。 青色LEDが速い点滅に変わる。 
 * [Discovered Devices]リストにPHU-111デバイスが表示されたらタップし、[Connect]をタップする。  
 
 **環境：**  
