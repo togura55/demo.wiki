@@ -6,7 +6,7 @@ SigCaptXのWindows 実行環境をセットアップする方法を解説しま�
 OS: Windows 10 Enterprise X64 JA, バージョン 1909  
 SDK: Signature-SDK-Windows-4.5.5  
 デバイス: Wacom Signpad STU-540  
-ブラウザ： Chrome Browser XXX  
+ブラウザ： Google Chrome 80.0.3987.149  
   
 **準備：**  
 SigCaptXライブラリインストーラーを入手します。以下のページの"Download Signature SDK for Windows Desktop"リンクからダウンロードできます。ダウンロードしたzipファイルは解凍しておきます。ダウンロードサイトには Wacom ID (取得無料）によるログインが必要です。  
